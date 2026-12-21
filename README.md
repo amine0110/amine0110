@@ -12,7 +12,7 @@
 
 ## Right now: FennecSeg
 
-<a href="https://github.com/pycadd/FennecSeg"><img src="assets/turntable.gif" alt="Rotating 3D view of all nine FennecSeg models' predictions on one whole-body CT" width="270" align="right"></a>
+<a href="https://github.com/pycadd/FennecSeg"><img src="assets/turntable.gif" alt="Rotating 3D view of all nine FennecSeg models' predictions on one whole-body CT" width="32%" align="right"></a>
 
 Our open CT segmentation models. One whole-body scan goes in, 145 labelled structures come out, and each model takes about a second on a desktop GPU.
 
