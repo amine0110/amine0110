@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Mohammed El Amine Mokhtari, co-founder and tech lead at PYCAD. Medical imaging software: DICOM viewers, AI segmentation, implant planning, open CT models.">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .eyebrow { font-size: 14px; font-weight: 700; letter-spacing: 3px; fill: #FFC60A; }
+    .name { font-size: 40px; font-weight: 700; fill: #f0f3f6; }
+    .role { font-size: 21px; fill: #9aa4b2; }
+    .lead { font-size: 23px; fill: #9aa4b2; }
+    .kw { font-size: 23px; font-weight: 600; fill: #FFC60A; opacity: 0; animation: kw 12s infinite; }
+    .k2 { animation-delay: 3s; } .k3 { animation-delay: 6s; } .k4 { animation-delay: 9s; }
+    .num { font-size: 28px; font-weight: 700; fill: #f0f3f6; }
+    .cap { font-size: 13px; fill: #7d8794; }
+    .tag { font-size: 13px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #9aa4b2; }
+    .org { animation: seg 7s infinite backwards; }
+    .scan { animation: scan 7s infinite linear; }
+    @keyframes kw { 0% { opacity: 0; } 3%, 22% { opacity: 1; } 25%, 100% { opacity: 0; } }
+    @keyframes seg { 0% { opacity: 0; } 6%, 80% { opacity: 1; } 92%, 100% { opacity: 0; } }
+    @keyframes scan { 0% { transform: translateY(0); opacity: 0; } 3% { opacity: 1; } 42% { opacity: 1; } 45% { transform: translateY(270px); opacity: 0; } 100% { transform: translateY(270px); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .org, .scan, .kw { animation: none; } .scan { opacity: 0; } .k1 { opacity: 1; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#151b26"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+    <clipPath id="body"><ellipse cx="910" cy="180" rx="190" ry="135"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="380" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="16" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="379" rx="16" fill="none" stroke="#30363d"/>
+
+  <text x="60" y="88" class="eyebrow">PYCAD · MEDICAL IMAGING SOFTWARE</text>
+  <text x="60" y="140" class="name">Mohammed El Amine Mokhtari</text>
+  <text x="60" y="176" class="role">Co-founder and tech lead</text>
+
+  <text x="60" y="236" class="lead">Building</text>
+  <text x="158" y="236" class="kw k1">DICOM viewers in the browser</text>
+  <text x="158" y="236" class="kw k2">AI segmentation for CT and CBCT</text>
+  <text x="158" y="236" class="kw k3">implant planning tools</text>
+  <text x="158" y="236" class="kw k4">open CT models: FennecSeg</text>
+
+  <line x1="60" y1="272" x2="560" y2="272" stroke="#30363d"/>
+  <text x="60" y="314" class="num">9</text>
+  <text x="60" y="336" class="cap">open CT models</text>
+  <text x="220" y="314" class="num">145</text>
+  <text x="220" y="336" class="cap">structures segmented</text>
+  <text x="400" y="314" class="num">~1 s</text>
+  <text x="400" y="336" class="cap">per model, per scan</text>
+
+  <!-- stylised axial CT slice being segmented -->
+  <ellipse cx="910" cy="180" rx="190" ry="135" fill="#11161d" stroke="#3a424d" stroke-width="2"/>
+  <ellipse cx="910" cy="180" rx="172" ry="118" fill="#1a2029"/>
+  <g>
+    <path class="org" style="animation-delay:.9s" fill="#E8B04A" d="M935 118c14-22 62-26 84-8 16 14 8 38-16 44-24 6-58 2-68-12-5-8-4-16 0-24z"/>
+    <path class="org" style="animation-delay:1.2s" fill="#D9695F" d="M752 158c-4-48 52-84 118-78 34 3 54 16 52 40-2 26-18 50-44 68-30 20-72 30-100 14-16-9-24-24-26-44z"/>
+    <path class="org" style="animation-delay:1.6s" fill="none" stroke="#F2D16B" stroke-width="17" stroke-linecap="round" d="M898 184c30-16 70-14 112 0"/>
+    <path class="org" style="animation-delay:1.7s" fill="#6FB36B" d="M1040 150c20-8 38 10 38 40 0 28-14 52-30 54-14 2-22-14-20-40 2-24 2-48 12-54z"/>
+    <ellipse class="org" style="animation-delay:2s" cx="890" cy="212" rx="12" ry="10" fill="#4C8DF6"/>
+    <circle class="org" style="animation-delay:2s" cx="926" cy="212" r="11" fill="#E5484D"/>
+    <ellipse class="org" style="animation-delay:2.3s" cx="832" cy="238" rx="25" ry="33" fill="#4FB3C9" transform="rotate(18 832 238)"/>
+    <ellipse class="org" style="animation-delay:2.3s" cx="990" cy="238" rx="25" ry="33" fill="#4FB3C9" transform="rotate(-18 990 238)"/>
+    <path class="org" style="animation-delay:2.5s" fill="#B99BE0" d="M910 226a25 25 0 0 1 25 25c0 10-6 17-13 21l10 26h-44l10-26c-7-4-13-11-13-21a25 25 0 0 1 25-25z"/>
+  </g>
+  <g clip-path="url(#body)">
+    <g class="scan">
+      <rect x="720" y="27" width="380" height="18" fill="#FFC60A" opacity="0.10"/>
+      <line x1="720" y1="45" x2="1100" y2="45" stroke="#FFC60A" stroke-width="2"/>
+    </g>
+  </g>
+
+  <g class="org" style="animation-delay:.9s"><line x1="1010" y1="112" x2="1092" y2="76" stroke="#5b6572"/><text x="1098" y="78" class="tag">stomach</text></g>
+  <g class="org" style="animation-delay:1.7s"><line x1="1078" y1="186" x2="1112" y2="186" stroke="#5b6572"/><text x="1118" y="190" class="tag">spleen</text></g>
+  <g class="org" style="animation-delay:2.3s"><line x1="1008" y1="256" x2="1088" y2="290" stroke="#5b6572"/><text x="1094" y="296" class="tag">kidney</text></g>
+  <g class="org" style="animation-delay:1.2s"><line x1="790" y1="110" x2="742" y2="70" stroke="#5b6572"/><text x="736" y="64" class="tag" text-anchor="end">liver</text></g>
+</svg>

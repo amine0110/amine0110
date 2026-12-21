@@ -1,32 +1,64 @@
-<h1 align="center">Mohammed El Amine Mokhtari</h1>
-
 <p align="center">
-  Co-founder and tech lead at <a href="https://pycad.co"><b>PYCAD</b></a>.<br>
-  We build medical imaging software: DICOM viewers, AI segmentation, and the platforms around them.
+  <a href="https://pycad.co"><img src="assets/banner.svg" alt="Mohammed El Amine Mokhtari, co-founder and tech lead at PYCAD. Medical imaging software: DICOM viewers, AI segmentation, implant planning and open CT models." width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://pycad.co"><img src="https://img.shields.io/badge/pycad.co-0d1117?style=flat-square&logo=googlechrome&logoColor=white" alt="pycad.co"></a>
-  <a href="https://github.com/pycadd"><img src="https://img.shields.io/badge/GitHub-pycadd-0d1117?style=flat-square&logo=github&logoColor=white" alt="PYCAD on GitHub"></a>
-  <a href="https://huggingface.co/amine0110/fennecseg"><img src="https://img.shields.io/badge/Hugging%20Face-models-0d1117?style=flat-square&logo=huggingface&logoColor=white" alt="Models on Hugging Face"></a>
-  <a href="https://www.youtube.com/channel/UCdYyILlPlehK4fKS5DiuMXQ"><img src="https://img.shields.io/badge/YouTube-0d1117?style=flat-square&logo=youtube&logoColor=white" alt="PYCAD on YouTube"></a>
-  <a href="https://www.linkedin.com/in/mohammed-el-amine-mokhtari/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://pycad.co"><img src="https://img.shields.io/badge/pycad.co-FFC60A?style=for-the-badge&logo=googlechrome&logoColor=black" alt="pycad.co"></a>
+  <a href="https://github.com/pycadd"><img src="https://img.shields.io/badge/pycadd-161b22?style=for-the-badge&logo=github&logoColor=white" alt="PYCAD on GitHub"></a>
+  <a href="https://huggingface.co/amine0110/fennecseg"><img src="https://img.shields.io/badge/Models-161b22?style=for-the-badge&logo=huggingface&logoColor=FFC60A" alt="Models on Hugging Face"></a>
+  <a href="https://www.youtube.com/channel/UCdYyILlPlehK4fKS5DiuMXQ"><img src="https://img.shields.io/badge/YouTube-161b22?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="PYCAD on YouTube"></a>
+  <a href="https://www.linkedin.com/in/mohammed-el-amine-mokhtari/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"></a>
 </p>
+
+## Right now: FennecSeg
+
+<a href="https://github.com/pycadd/FennecSeg"><img src="assets/turntable.gif" alt="Rotating 3D view of all nine FennecSeg models' predictions on one whole-body CT" width="270" align="right"></a>
+
+Our open CT segmentation models. One whole-body scan goes in, 145 labelled structures come out, and each model takes about a second on a desktop GPU.
+
+- 🧩 **Nine free models**: organs, vessels, spine, ribs, bones, muscles and limbs. Apache-2.0.
+- ⚡ **Small and fast**: accuracy close to TotalSegmentator on its own test split, with compact networks.
+- 🔬 **Inside 3D Slicer**: the same models as an extension, [SlicerFennecSeg](https://github.com/pycadd/SlicerFennecSeg).
+- 📏 **FennecLens**: age, sex, height and weight estimated from the segmentations. Research use.
+
+[**Code**](https://github.com/pycadd/FennecSeg) · [**Project page**](https://pycadd.github.io/FennecSeg/) · [**Models**](https://huggingface.co/amine0110/fennecseg) · [**FennecSeg paper**](https://arxiv.org/abs/2611.38223) · [**FennecLens paper**](https://arxiv.org/abs/2612.31303)
+
+<br clear="right">
 
 <p align="center">
-  <a href="https://github.com/pycadd/FennecSeg"><img src="assets/fennecseg.jpg" alt="FennecSeg predictions on a CT scan: 3D render, coronal and sagittal slices" width="100%"></a><br>
-  <sub>FennecSeg, our open CT segmentation models, on a whole-body scan.</sub>
+  <a href="https://arxiv.org/abs/2612.31303"><img src="assets/fenneclens.jpg" alt="FennecLens 0.3 on 1,991 adult PET/CT scans: estimated against real age, weight and height, and 99% of sexes correctly estimated" width="100%"></a>
 </p>
 
-## What I work on
+## What we build at PYCAD
 
-| Project | What it is |
-|---|---|
-| **[FennecSeg](https://github.com/pycadd/FennecSeg)** | Compact, fast 3D CT segmentation. Nine free models cover 145 structures (organs, vessels, spine, ribs, bones, muscles, limbs), and each benchmarked model runs in about one second per scan on an RTX 4070. Apache-2.0. [Paper](https://arxiv.org/abs/2611.38223) · [Project page](https://pycadd.github.io/FennecSeg/) · [Models](https://huggingface.co/amine0110/fennecseg) |
-| **[FennecLens](https://github.com/pycadd/FennecSeg#fenneclens-body-estimates)** | Measurements on top of the segmentations: age, sex, height and weight estimated from an adult CT. Research use. [Paper](https://arxiv.org/abs/2612.31303) |
-| **[SlicerFennecSeg](https://github.com/pycadd/SlicerFennecSeg)** | The same models inside 3D Slicer, as an extension. |
-| **[PYCAD viewers](https://pycad.co/products/)** | Browser-based DICOM viewers for CT, MRI and dental CBCT, with AI segmentation and implant planning. Nothing to install. |
-| **[Client platforms](https://pycad.co/case-studies/)** | Custom imaging platforms for dentistry, orthopedics and forensic medicine: viewer, case management, segmentation and PACS in one product. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://pycad.co/products/"><img src="assets/card-dicom-viewer.jpg" alt="PYCAD DICOM Viewer showing a 3D segmentation of ribs, spine and organs" width="100%"></a>
+      <b><a href="https://pycad.co/products/">DICOM Viewer</a></b><br>
+      CT and MRI in the browser, with AI segmentation and 3D. Nothing to install.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://pycad.co/products/dental-viewer/"><img src="assets/card-dental-viewer.jpg" alt="PYCAD Dental Viewer with a panoramic view, the mandibular canal and an implant in 3D" width="100%"></a>
+      <b><a href="https://pycad.co/products/dental-viewer/">Dental Viewer</a></b><br>
+      CBCT to panoramic, mandibular canal tracing and implant planning.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://pycad.co/demos/"><img src="assets/card-implant-demo.jpg" alt="Interactive 3D demo of a reverse shoulder baseplate" width="100%"></a>
+      <b><a href="https://pycad.co/demos/">Interactive 3D implant demos</a></b><br>
+      Step-by-step 3D walk-throughs of an implant, in the browser.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/pycadd/SlicerFennecSeg"><img src="assets/card-slicer.jpg" alt="FennecSeg segmentations shown in 3D Slicer" width="100%"></a>
+      <b><a href="https://github.com/pycadd/SlicerFennecSeg">FennecSeg in 3D Slicer</a></b><br>
+      Our open models, one click away in the tool researchers already use.
+    </td>
+  </tr>
+</table>
+
+We also build complete platforms for clients in dentistry, orthopedics and forensic medicine: viewer, case management, segmentation and PACS in one product. [See the case studies](https://pycad.co/case-studies/).
 
 ## Live from PYCAD
 
