@@ -20,7 +20,7 @@
 
 ## What I work on
 
-| | |
+| Project | What it is |
 |---|---|
 | **[FennecSeg](https://github.com/pycadd/FennecSeg)** | Compact, fast 3D CT segmentation. Nine free models cover 145 structures (organs, vessels, spine, ribs, bones, muscles, limbs), and each benchmarked model runs in about one second per scan on an RTX 4070. Apache-2.0. [Paper](https://arxiv.org/abs/2611.38223) · [Project page](https://pycadd.github.io/FennecSeg/) · [Models](https://huggingface.co/amine0110/fennecseg) |
 | **[FennecLens](https://github.com/pycadd/FennecSeg#fenneclens-body-estimates)** | Measurements on top of the segmentations: age, sex, height and weight estimated from an adult CT. Research use. [Paper](https://arxiv.org/abs/2612.31303) |
