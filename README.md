@@ -9,7 +9,7 @@
   <a href="https://pycad.co"><img src="https://img.shields.io/badge/pycad.co-0d1117?style=flat-square&logo=googlechrome&logoColor=white" alt="pycad.co"></a>
   <a href="https://github.com/pycadd"><img src="https://img.shields.io/badge/GitHub-pycadd-0d1117?style=flat-square&logo=github&logoColor=white" alt="PYCAD on GitHub"></a>
   <a href="https://huggingface.co/amine0110/fennecseg"><img src="https://img.shields.io/badge/Hugging%20Face-models-0d1117?style=flat-square&logo=huggingface&logoColor=white" alt="Models on Hugging Face"></a>
-  <a href="https://www.youtube.com/channel/UCdYyILlPlehK4fKS5DiuMXQ"><img src="https://img.shields.io/youtube/channel/subscribers/UCdYyILlPlehK4fKS5DiuMXQ?style=flat-square&logo=youtube&logoColor=white&label=YouTube&labelColor=0d1117&color=30363d" alt="PYCAD on YouTube"></a>
+  <a href="https://www.youtube.com/channel/UCdYyILlPlehK4fKS5DiuMXQ"><img src="https://img.shields.io/badge/YouTube-0d1117?style=flat-square&logo=youtube&logoColor=white" alt="PYCAD on YouTube"></a>
   <a href="https://www.linkedin.com/in/mohammed-el-amine-mokhtari/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
