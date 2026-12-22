@@ -104,17 +104,17 @@ More on the [PYCAD YouTube channel](https://www.youtube.com/channel/UCdYyILlPleh
 ### Latest posts
 
 <!-- posts:start -->
+- [FennecLens paper: age, sex, height and weight from open CT](https://pycad.co/blog/fenneclens-paper-open-ct-age-sex-height-weight/) · 22 Dec 2026
+- [DeDP-KD: One Glioma Segmenter for Any Missing MRI Sequence](https://pycad.co/blog/dedp-kd-glioma-segmentation-missing-mri/) · 22 Dec 2026
 - [Streak2Inverse: per-scan denoising for dark-field lung CT](https://pycad.co/blog/streak2inverse-zero-shot-dark-field-ct-denoising/) · 21 Dec 2026
 - [Palette Augmentation: keep the texture inside the lesion](https://pycad.co/blog/palette-augmentation-texture-medical-segmentation/) · 21 Dec 2026
 - [Few-Shot Retrieval for MRI Sequence Checks, No Retraining](https://pycad.co/blog/mri-quality-check-few-shot-retrieval-sequence-detection/) · 20 Dec 2026
-- [Frozen mammography models: check feature distance before you deploy](https://pycad.co/blog/mammography-foundation-models-cross-population-transfer/) · 20 Dec 2026
-- [FennecSeg dental39: 39 Dental CBCT Structures in One Pass](https://pycad.co/blog/fennecseg-dental39-dental-cbct-segmentation-one-pass/) · 19 Dec 2026
 <!-- posts:end -->
 
 More on the [PYCAD blog](https://pycad.co/blog/).
 
 <!-- stamp:start -->
-<sub>These three lists refresh on their own every few hours. Last change: 21 Dec 2026.</sub>
+<sub>These three lists refresh on their own every few hours. Last change: 22 Dec 2026.</sub>
 <!-- stamp:end -->
 
 ## Open-source tutorials and tools
