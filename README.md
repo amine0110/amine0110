@@ -104,11 +104,11 @@ More on the [PYCAD YouTube channel](https://www.youtube.com/channel/UCdYyILlPleh
 ### Latest posts
 
 <!-- posts:start -->
+- [Where nnU-Net Tumor Masks Fail Across 1,233 Routine MRIs](https://pycad.co/blog/nnunet-vestibular-schwannoma-segmentation-failure-modes/) · 23 Dec 2026
 - [Volume-Preserving Deep Registration for PSMA PET/CT Follow-Ups](https://pycad.co/blog/volume-preserving-deep-registration-psma-pet-ct/) · 23 Dec 2026
 - [FennecLens paper: age, sex, height and weight from open CT](https://pycad.co/blog/fenneclens-paper-open-ct-age-sex-height-weight/) · 22 Dec 2026
 - [DeDP-KD: One Glioma Segmenter for Any Missing MRI Sequence](https://pycad.co/blog/dedp-kd-glioma-segmentation-missing-mri/) · 22 Dec 2026
 - [Streak2Inverse: per-scan denoising for dark-field lung CT](https://pycad.co/blog/streak2inverse-zero-shot-dark-field-ct-denoising/) · 21 Dec 2026
-- [Palette Augmentation: keep the texture inside the lesion](https://pycad.co/blog/palette-augmentation-texture-medical-segmentation/) · 21 Dec 2026
 <!-- posts:end -->
 
 More on the [PYCAD blog](https://pycad.co/blog/).
