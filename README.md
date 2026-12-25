@@ -104,11 +104,11 @@ More on the [PYCAD YouTube channel](https://www.youtube.com/channel/UCdYyILlPleh
 ### Latest posts
 
 <!-- posts:start -->
+- [SlicerDSpace: Diffusion MRI Priors and Tractography Without T1w](https://pycad.co/blog/slicerdspace-t1w-free-diffusion-mri-3d-slicer/) · 25 Dec 2026
 - [4D-CTBakeGS: Baking 4D CT Into Browser-Ready Gaussian Splats](https://pycad.co/blog/4d-ctbakegs-4d-ct-gaussian-splats-browser/) · 25 Dec 2026
 - [Open-wave: Pulseq Wave-CAIPI for Fast Multicontrast Brain MRI](https://pycad.co/blog/open-wave-pulseq-wave-caipi-brain-mri/) · 24 Dec 2026
 - [VICTRE-Paired: Paired Low-Dose Projections for Breast Tomosynthesis](https://pycad.co/blog/victre-paired-low-dose-breast-tomosynthesis/) · 24 Dec 2026
 - [Where nnU-Net Tumor Masks Fail Across 1,233 Routine MRIs](https://pycad.co/blog/nnunet-vestibular-schwannoma-segmentation-failure-modes/) · 23 Dec 2026
-- [Volume-Preserving Deep Registration for PSMA PET/CT Follow-Ups](https://pycad.co/blog/volume-preserving-deep-registration-psma-pet-ct/) · 23 Dec 2026
 <!-- posts:end -->
 
 More on the [PYCAD blog](https://pycad.co/blog/).
