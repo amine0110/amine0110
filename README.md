@@ -104,11 +104,11 @@ More on the [PYCAD YouTube channel](https://www.youtube.com/channel/UCdYyILlPleh
 ### Latest posts
 
 <!-- posts:start -->
+- [Where is the 3D model guessing? Marking estimated bone in dental CBCT](https://pycad.co/blog/dental-cbct-estimated-bone/) · 27 Dec 2026
+- [HiLo-CBCT-LTR: Paired Low- and High-Dose CBCT for Reconstruction](https://pycad.co/blog/hilo-cbct-ltr-paired-low-dose-cbct/) · 27 Dec 2026
 - [Disease Foundation: CT Disease Detection and Masks From Reports](https://pycad.co/blog/disease-foundation-ct-disease-detection-from-reports/) · 27 Dec 2026
 - [SegLite-CT: Whole-Body CT Segmentation in Your Browser](https://pycad.co/blog/seglite-ct-browser-whole-body-ct-segmentation/) · 26 Dec 2026
 - [Physical-Space Conversion: Run 1-mm MRI Models on Thick Slices](https://pycad.co/blog/physical-space-conversion-thick-slice-brain-mri/) · 26 Dec 2026
-- [SlicerDSpace: Diffusion MRI Priors and Tractography Without T1w](https://pycad.co/blog/slicerdspace-t1w-free-diffusion-mri-3d-slicer/) · 25 Dec 2026
-- [4D-CTBakeGS: Baking 4D CT Into Browser-Ready Gaussian Splats](https://pycad.co/blog/4d-ctbakegs-4d-ct-gaussian-splats-browser/) · 25 Dec 2026
 <!-- posts:end -->
 
 More on the [PYCAD blog](https://pycad.co/blog/).
