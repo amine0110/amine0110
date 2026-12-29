@@ -104,17 +104,17 @@ More on the [PYCAD YouTube channel](https://www.youtube.com/channel/UCdYyILlPleh
 ### Latest posts
 
 <!-- posts:start -->
+- [LUCAS: Training Chest X-ray Models With Same-Patient CT Scans](https://pycad.co/blog/lucas-ct-supervised-chest-radiographs/) · 29 Dec 2026
+- [FireForge: Visual MRI Pipelines That Return Images to the Scanner](https://pycad.co/blog/fireforge-visual-mri-scanner-pipelines/) · 29 Dec 2026
 - [MEPVA: Pseudo-Video Training Helps Polyp Masks Survive Blurry Frames](https://pycad.co/blog/mepva-pseudo-video-polyp-segmentation/) · 28 Dec 2026
 - [Möbius: Medical VLM Answers and SAM Masks That Check Each Other](https://pycad.co/blog/mobius-medical-vlm-sam-cross-check/) · 28 Dec 2026
 - [Where is the 3D model guessing? Marking estimated bone in dental CBCT](https://pycad.co/blog/dental-cbct-estimated-bone/) · 27 Dec 2026
-- [HiLo-CBCT-LTR: Paired Low- and High-Dose CBCT for Reconstruction](https://pycad.co/blog/hilo-cbct-ltr-paired-low-dose-cbct/) · 27 Dec 2026
-- [Disease Foundation: CT Disease Detection and Masks From Reports](https://pycad.co/blog/disease-foundation-ct-disease-detection-from-reports/) · 27 Dec 2026
 <!-- posts:end -->
 
 More on the [PYCAD blog](https://pycad.co/blog/).
 
 <!-- stamp:start -->
-<sub>These three lists refresh on their own every few hours. Last change: 28 Dec 2026.</sub>
+<sub>These three lists refresh on their own every few hours. Last change: 29 Dec 2026.</sub>
 <!-- stamp:end -->
 
 ## Open-source tutorials and tools
