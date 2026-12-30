@@ -67,11 +67,11 @@ We also build complete platforms for clients in dentistry, orthopedics and foren
 <!-- commits:start -->
 | Date | Repository | Change |
 |---|---|---|
+| 29&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [Docs: how to use the graphics cores of a Mac (--device mps)](https://github.com/pycadd/FennecSeg/commit/ce39d18eefabdc7923ba58621dd3ef2f4b11e897) |
+| 29&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [lungvessels4: lung arteries, veins and airways; organ-first step; library 0.5.0](https://github.com/pycadd/FennecSeg/commit/790a97fc9f910b8ae36a699473371ec14ffbba16) |
+| 29&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [Process long scans in stretches along z when the class buffer does not fit on the GPU](https://github.com/pycadd/FennecSeg/commit/8d1808d952646628d6d82e3230dfc50984e8b1b8) |
+| 29&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [Fix in-memory images whose reorientation gives a flipped array](https://github.com/pycadd/FennecSeg/commit/bf9af2dc88f70a1649f341c10638151d921259d7) |
 | 21&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [FennecLens paper: arXiv 2612.31303 in README, citation and site](https://github.com/pycadd/FennecSeg/commit/d3c768e0c668255ffd679d6c375ed9cdc76c8a03) |
-| 19&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [Site: dental CBCT model section (on request)](https://github.com/pycadd/FennecSeg/commit/03eff0694f74226beb1604b1bf8517e392f2ccdf) |
-| 19&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [README: dental model pictures](https://github.com/pycadd/FennecSeg/commit/150c6e78a369e0061daabcc152976c995f091e4b) |
-| 19&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [README: dental CBCT model, available on request](https://github.com/pycadd/FennecSeg/commit/05468f95967934d9dfc7753c508964acc50c93e9) |
-| 18&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [README: link to the project page](https://github.com/pycadd/FennecSeg/commit/66b400ed0b3ed8955ef53de2381489f349113536) |
 | 18&nbsp;Dec&nbsp;2026 | [SlicerFennecSeg](https://github.com/pycadd/SlicerFennecSeg) | [fennecseg library 0.4.0 (limbs28 from the main model repo, GPU memory fix, FennecLens 0.3)](https://github.com/pycadd/SlicerFennecSeg/commit/63ea7e85ff694d6a49f06f385ebcc6f56b781cdd) |
 <!-- commits:end -->
 
@@ -114,7 +114,7 @@ More on the [PYCAD YouTube channel](https://www.youtube.com/channel/UCdYyILlPleh
 More on the [PYCAD blog](https://pycad.co/blog/).
 
 <!-- stamp:start -->
-<sub>These three lists refresh on their own every few hours. Last change: 29 Dec 2026.</sub>
+<sub>These three lists refresh on their own every few hours. Last change: 30 Dec 2026.</sub>
 <!-- stamp:end -->
 
 ## Open-source tutorials and tools
