@@ -104,11 +104,11 @@ More on the [PYCAD YouTube channel](https://www.youtube.com/channel/UCdYyILlPleh
 ### Latest posts
 
 <!-- posts:start -->
+- [MVAA: Testing Mitral Valve Segmentation Across Three Modalities](https://pycad.co/blog/mvaa-mitral-valve-segmentation-ct-ultrasound/) · 30 Dec 2026
 - [LUCAS: Training Chest X-ray Models With Same-Patient CT Scans](https://pycad.co/blog/lucas-ct-supervised-chest-radiographs/) · 29 Dec 2026
 - [FireForge: Visual MRI Pipelines That Return Images to the Scanner](https://pycad.co/blog/fireforge-visual-mri-scanner-pipelines/) · 29 Dec 2026
 - [MEPVA: Pseudo-Video Training Helps Polyp Masks Survive Blurry Frames](https://pycad.co/blog/mepva-pseudo-video-polyp-segmentation/) · 28 Dec 2026
 - [Möbius: Medical VLM Answers and SAM Masks That Check Each Other](https://pycad.co/blog/mobius-medical-vlm-sam-cross-check/) · 28 Dec 2026
-- [Where is the 3D model guessing? Marking estimated bone in dental CBCT](https://pycad.co/blog/dental-cbct-estimated-bone/) · 27 Dec 2026
 <!-- posts:end -->
 
 More on the [PYCAD blog](https://pycad.co/blog/).
