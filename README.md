@@ -67,12 +67,12 @@ We also build complete platforms for clients in dentistry, orthopedics and foren
 <!-- commits:start -->
 | Date | Repository | Change |
 |---|---|---|
+| 31&nbsp;Dec&nbsp;2026 | [SlicerFennecSeg](https://github.com/pycadd/SlicerFennecSeg) | [fennecseg library 0.7.0: lung vessels, lung segments and liver veins; notes shown at the…](https://github.com/pycadd/SlicerFennecSeg/commit/b4c5bb64b6d6e1f7a148e24e192c5a9b4026185e) |
 | 31&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [lungsegments18: the 18 segments of the lungs from lobes, vessels and airways; library 0.7…](https://github.com/pycadd/FennecSeg/commit/b3c08237b1ea805deccb1c12c49681cbab71babd) |
 | 30&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [liverveins2: hepatic and portal veins on contrast CT; steady speed over many scans; libra…](https://github.com/pycadd/FennecSeg/commit/3b38257cacca80506af45e71f8af15e615adc0e4) |
 | 29&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [Docs: how to use the graphics cores of a Mac (--device mps)](https://github.com/pycadd/FennecSeg/commit/ce39d18eefabdc7923ba58621dd3ef2f4b11e897) |
 | 29&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [lungvessels4: lung arteries, veins and airways; organ-first step; library 0.5.0](https://github.com/pycadd/FennecSeg/commit/790a97fc9f910b8ae36a699473371ec14ffbba16) |
 | 29&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [Process long scans in stretches along z when the class buffer does not fit on the GPU](https://github.com/pycadd/FennecSeg/commit/8d1808d952646628d6d82e3230dfc50984e8b1b8) |
-| 18&nbsp;Dec&nbsp;2026 | [SlicerFennecSeg](https://github.com/pycadd/SlicerFennecSeg) | [fennecseg library 0.4.0 (limbs28 from the main model repo, GPU memory fix, FennecLens 0.3)](https://github.com/pycadd/SlicerFennecSeg/commit/63ea7e85ff694d6a49f06f385ebcc6f56b781cdd) |
 <!-- commits:end -->
 
 ### Latest videos
