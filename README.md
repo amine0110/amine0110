@@ -67,11 +67,11 @@ We also build complete platforms for clients in dentistry, orthopedics and foren
 <!-- commits:start -->
 | Date | Repository | Change |
 |---|---|---|
+| 31&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [lungsegments18: the 18 segments of the lungs from lobes, vessels and airways; library 0.7…](https://github.com/pycadd/FennecSeg/commit/b3c08237b1ea805deccb1c12c49681cbab71babd) |
 | 30&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [liverveins2: hepatic and portal veins on contrast CT; steady speed over many scans; libra…](https://github.com/pycadd/FennecSeg/commit/3b38257cacca80506af45e71f8af15e615adc0e4) |
 | 29&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [Docs: how to use the graphics cores of a Mac (--device mps)](https://github.com/pycadd/FennecSeg/commit/ce39d18eefabdc7923ba58621dd3ef2f4b11e897) |
 | 29&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [lungvessels4: lung arteries, veins and airways; organ-first step; library 0.5.0](https://github.com/pycadd/FennecSeg/commit/790a97fc9f910b8ae36a699473371ec14ffbba16) |
 | 29&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [Process long scans in stretches along z when the class buffer does not fit on the GPU](https://github.com/pycadd/FennecSeg/commit/8d1808d952646628d6d82e3230dfc50984e8b1b8) |
-| 29&nbsp;Dec&nbsp;2026 | [FennecSeg](https://github.com/pycadd/FennecSeg) | [Fix in-memory images whose reorientation gives a flipped array](https://github.com/pycadd/FennecSeg/commit/bf9af2dc88f70a1649f341c10638151d921259d7) |
 | 18&nbsp;Dec&nbsp;2026 | [SlicerFennecSeg](https://github.com/pycadd/SlicerFennecSeg) | [fennecseg library 0.4.0 (limbs28 from the main model repo, GPU memory fix, FennecLens 0.3)](https://github.com/pycadd/SlicerFennecSeg/commit/63ea7e85ff694d6a49f06f385ebcc6f56b781cdd) |
 <!-- commits:end -->
 
@@ -104,17 +104,17 @@ More on the [PYCAD YouTube channel](https://www.youtube.com/channel/UCdYyILlPleh
 ### Latest posts
 
 <!-- posts:start -->
+- [SlicerAgentKit: Correcting Text-Prompted Masks Inside 3D Slicer](https://pycad.co/blog/sliceragentkit-3d-segmentation-refinement-slicer/) · 31 Dec 2026
 - [FennecSeg lungvessels4: Separate Lung Artery and Vein CT Overlays](https://pycad.co/blog/fennecseg-lungvessels4-lung-vessels-airways-ct/) · 30 Dec 2026
 - [MVAA: Testing Mitral Valve Segmentation Across Three Modalities](https://pycad.co/blog/mvaa-mitral-valve-segmentation-ct-ultrasound/) · 30 Dec 2026
 - [LUCAS: Training Chest X-ray Models With Same-Patient CT Scans](https://pycad.co/blog/lucas-ct-supervised-chest-radiographs/) · 29 Dec 2026
 - [FireForge: Visual MRI Pipelines That Return Images to the Scanner](https://pycad.co/blog/fireforge-visual-mri-scanner-pipelines/) · 29 Dec 2026
-- [MEPVA: Pseudo-Video Training Helps Polyp Masks Survive Blurry Frames](https://pycad.co/blog/mepva-pseudo-video-polyp-segmentation/) · 28 Dec 2026
 <!-- posts:end -->
 
 More on the [PYCAD blog](https://pycad.co/blog/).
 
 <!-- stamp:start -->
-<sub>These three lists refresh on their own every few hours. Last change: 30 Dec 2026.</sub>
+<sub>These three lists refresh on their own every few hours. Last change: 31 Dec 2026.</sub>
 <!-- stamp:end -->
 
 ## Open-source tutorials and tools
