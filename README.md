@@ -104,17 +104,17 @@ More on the [PYCAD YouTube channel](https://www.youtube.com/channel/UCdYyILlPleh
 ### Latest posts
 
 <!-- posts:start -->
+- [FennecSeg lungsegments18: Add Lung Segments to CT Viewer Overlays](https://pycad.co/blog/fennecseg-lungsegments18-chest-ct-lung-segments/) · 31 Dec 2026
 - [SlicerAgentKit: Correcting Text-Prompted Masks Inside 3D Slicer](https://pycad.co/blog/sliceragentkit-3d-segmentation-refinement-slicer/) · 31 Dec 2026
 - [FennecSeg lungvessels4: Separate Lung Artery and Vein CT Overlays](https://pycad.co/blog/fennecseg-lungvessels4-lung-vessels-airways-ct/) · 30 Dec 2026
 - [MVAA: Testing Mitral Valve Segmentation Across Three Modalities](https://pycad.co/blog/mvaa-mitral-valve-segmentation-ct-ultrasound/) · 30 Dec 2026
 - [LUCAS: Training Chest X-ray Models With Same-Patient CT Scans](https://pycad.co/blog/lucas-ct-supervised-chest-radiographs/) · 29 Dec 2026
-- [FireForge: Visual MRI Pipelines That Return Images to the Scanner](https://pycad.co/blog/fireforge-visual-mri-scanner-pipelines/) · 29 Dec 2026
 <!-- posts:end -->
 
 More on the [PYCAD blog](https://pycad.co/blog/).
 
 <!-- stamp:start -->
-<sub>These three lists refresh on their own every few hours. Last change: 31 Dec 2026.</sub>
+<sub>These three lists refresh on their own every few hours. Last change: 1 Jan 2027.</sub>
 <!-- stamp:end -->
 
 ## Open-source tutorials and tools
